@@ -111,6 +111,7 @@ const STATIC_PAGES = [
   'panel-ac-manufacturer-in-odisha',
   'top-panel-ac-manufacturer-in-gurugram',
   'top-panel-ac-manufacturer-in-manesar',
+  'top-panel-ac-manufacturer-in-hyderabad',
   'support-form',
   'sitemap',
 ];

@@ -594,8 +594,15 @@ export default function Blog() {
       image: "",
       link: "/top-panel-ac-manufacturer-in-manesar",
       img:"/Top Panel ac manufacturer in manesar.webp", 
-    }
-  ];
+    },
+    {id:68,
+      title: "Top Panel AC Manufacturer in Hyderabad | Industrial Enclosure Coolers",
+      date: "Nov 2026",
+      image: "",
+      link: "/top-panel-ac-manufacturer-in-hyderabad",
+      img:"/Top Panel ac manufacturer in hyderabad.webp",
+    },
+    ];
   
 
  return (
