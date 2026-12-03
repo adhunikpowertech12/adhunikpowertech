@@ -553,7 +553,7 @@ export default function PanelAirConditioners() {
                     <th scope="col" className="py-1 px-1 text-[10px] border-r border-gray-100">2500 Watt</th>
                     <th scope="col" className="py-1 px-1 text-[10px] border-r border-gray-100">3000 Watt</th>
                     <th scope="col" className="py-1 px-1 text-[10px] border-r border-gray-100">3500 Watt</th>
-                    <th scope="col" className="py-1 px-1 text-[10px] border-r border-gray-100">500 Watt</th>
+                    <th scope="col" className="py-1 px-1 text-[10px] border-r border-gray-100">5000 Watt</th>
                     <th scope="col" className="py-1 px-1 text-[10px] border-r border-gray-100">7000 Watt</th>
                   </tr>
                 </thead>
