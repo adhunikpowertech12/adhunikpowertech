@@ -604,7 +604,7 @@ export default function Blog() {
     },
     {id:69,
       title: "Government & PSU Industrial Panel Air Conditioners",
-      date: "Nov 2026",
+      date: "Dec 2026",
       image: "",
       link: "/government-psu-panel-air-conditioners",
       img:"/Government & PSU Industrial PAC.webp",
