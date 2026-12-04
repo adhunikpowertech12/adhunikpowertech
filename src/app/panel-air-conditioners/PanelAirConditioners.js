@@ -542,7 +542,7 @@ export default function PanelAirConditioners() {
                 <thead className="text-xs text-white font-sans font-extrabold uppercase bg-[#1379a1] border-b-2 border-gray-200">
                   <tr className="text-center">
                     <th scope="col" className="py-1 px-1 text-[10px] border-r border-gray-100 text-black font-sans font-extrabold bg-white sticky left-0 z-10">
-                      Capacity in Watt
+                        Capacity in Watt
                     </th>
                     <th scope="col" className="py-1 px-1 text-[10px] border-r border-gray-100 bg-white"></th>
                     <th scope="col" className="py-1 px-1 text-[10px] border-r border-gray-100">250 Watt</th>
@@ -553,7 +553,7 @@ export default function PanelAirConditioners() {
                     <th scope="col" className="py-1 px-1 text-[10px] border-r border-gray-100">2500 Watt</th>
                     <th scope="col" className="py-1 px-1 text-[10px] border-r border-gray-100">3000 Watt</th>
                     <th scope="col" className="py-1 px-1 text-[10px] border-r border-gray-100">3500 Watt</th>
-                    <th scope="col" className="py-1 px-1 text-[10px] border-r border-gray-100">500 Watt</th>
+                    <th scope="col" className="py-1 px-1 text-[10px] border-r border-gray-100">5000 Watt</th>
                     <th scope="col" className="py-1 px-1 text-[10px] border-r border-gray-100">7000 Watt</th>
                   </tr>
                 </thead>
