@@ -121,6 +121,7 @@ export default function SiteMap() {
     {href: '/top-panel-ac-manufacturer-in-gurugram', text: 'Panel AC Manufacturer in Gurugram', title: 'Top & Best Panel AC Manufacturer in Gurugram'},
     {href: '/top-panel-ac-manufacturer-in-manesar', text: 'Panel AC Manufacturer in Manesar', title: 'Top & Best Panel AC Manufacturer in Manesar'},
     {href: '/top-panel-ac-manufacturer-in-hyderabad', text: 'Panel AC Manufacturer in Hyderabad', title: 'Top & Best Panel AC Manufacturer in Hyderabad'},
+    {href: '/government-psu-panel-air-conditioners', text: 'Government & PSU Panel Air Conditioners', title: 'Government & PSU Panel Air Conditioners: Overview, Applications, and Benefits' },
 ];
 
   return (

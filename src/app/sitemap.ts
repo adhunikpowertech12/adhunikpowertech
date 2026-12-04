@@ -112,6 +112,7 @@ const STATIC_PAGES = [
   'top-panel-ac-manufacturer-in-gurugram',
   'top-panel-ac-manufacturer-in-manesar',
   'top-panel-ac-manufacturer-in-hyderabad',
+  'government-psu-panel-air-conditioners',
   'support-form',
   'sitemap',
 ];

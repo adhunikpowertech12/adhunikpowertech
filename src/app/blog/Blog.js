@@ -602,6 +602,13 @@ export default function Blog() {
       link: "/top-panel-ac-manufacturer-in-hyderabad",
       img:"/Top Panel ac manufacturer in hyderabad.webp",
     },
+    {id:69,
+      title: "Government & PSU Industrial Panel Air Conditioners",
+      date: "Nov 2026",
+      image: "",
+      link: "/government-psu-panel-air-conditioners",
+      img:"/Government & PSU Industrial PAC.webp",
+    },
     ];
   
 
