@@ -30,7 +30,7 @@ export const metadata = {
     siteName: 'Adhunik Powertech',
     images: [
       {
-        url: 'https://www.adhunikpowertech.com/images/products/panel-air-conditioner-industrial.webp',
+        url: 'https://www.adhunikpowertech.com/pac3500.webp',
         width: 1200,
         height: 630,
         alt: 'Adhunik Government & PSU Industrial Panel Air Conditioners'
@@ -73,7 +73,7 @@ export default function Page() {
         '@type': 'Product',
         '@id': 'https://www.adhunikpowertech.com/government-psu-panel-air-conditioners#product',
         name: 'Adhunik Heavy-Duty Industrial Panel Air Conditioners (Government & PSU Grade)',
-        image: 'https://www.adhunikpowertech.com/images/products/panel-air-conditioner-industrial.webp',
+        image: 'https://www.adhunikpowertech.com/pac3500.webp',
         description:
           'High-ambient closed-loop industrial electrical panel air conditioners (250W to 7000W) engineered for government plants and public sector undertakings, isolating MCC, PLC, DCS, and VFD panels from ambient heat, moisture, and conductive dust.',
         brand: {
@@ -82,8 +82,39 @@ export default function Page() {
         },
         manufacturer: {
           '@type': 'Organization',
+          '@id': 'https://www.adhunikpowertech.com/#organization',
           name: 'Adhunik Powertech Private Limited',
-          url: 'https://www.adhunikpowertech.com'
+          url: 'https://www.adhunikpowertech.com',
+          logo: 'https://www.adhunikpowertech.com/logo.webp',
+          address: {
+            '@type': 'PostalAddress',
+            streetAddress: '102, Tower 1, DLF Corporate Greens, Sector-74A',
+            addressLocality: 'Gurugram',
+            addressRegion: 'Haryana',
+            postalCode: '122004',
+            addressCountry: 'IN'
+          }
+        },
+        offers: {
+          '@type': 'AggregateOffer',
+          priceCurrency: 'INR',
+          lowPrice: '32000',
+          highPrice: '285000',
+          offerCount: '18',
+          priceValidUntil: '2027-12-31',
+          itemCondition: 'https://schema.org/NewCondition',
+          availability: 'https://schema.org/InStock',
+          seller: {
+            '@type': 'Organization',
+            name: 'Adhunik Powertech Private Limited'
+          }
+        },
+        aggregateRating: {
+          '@type': 'AggregateRating',
+          ratingValue: '4.8',
+          reviewCount: '34',
+          bestRating: '5',
+          worstRating: '1'
         },
         award: [
           'Class-I Local Supplier (>50% Domestic Value Addition)',
@@ -91,6 +122,18 @@ export default function Page() {
           'ISO 9001:2015 & CE Certified',
           'Type Tested IP55 Ingress Protection'
         ]
+      },
+      {
+        '@type': 'ItemPage',
+        '@id': 'https://www.adhunikpowertech.com/government-psu-panel-air-conditioners#webpage',
+        url: 'https://www.adhunikpowertech.com/government-psu-panel-air-conditioners',
+        name: 'Industrial Panel Air Conditioners for Government Plants & Public Sector Undertakings',
+        isPartOf: {
+          '@type': 'WebSite',
+          '@id': 'https://www.adhunikpowertech.com/#website',
+          name: 'Adhunik Powertech',
+          url: 'https://www.adhunikpowertech.com'
+        }
       }
     ]
   };
