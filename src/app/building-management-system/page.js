@@ -65,7 +65,7 @@ export const metadata = {
     title: "Building Management System (BMS) & HVAC Automation Solutions | Adhunik Powertech",
     description:
       "Explore intelligent Building Management System (BMS) and HVAC automation solutions by Adhunik Powertech. Achieve centralized control, energy efficiency, and reliable system monitoring for commercial and industrial facilities.",
-    url: "https://www.adhunikpowertech.com/bms",
+    url: "https://www.adhunikpowertech.com/building-management-system",
     type: "website",
     images: [
       {
@@ -79,7 +79,7 @@ export const metadata = {
 
   robots: "index, follow",
   alternates: {
-    canonical: "https://www.adhunikpowertech.com/bms",
+    canonical: "https://www.adhunikpowertech.com/building-management-system",
   },
   twitter: {
     card: "summary_large_image",
