@@ -133,7 +133,6 @@ export default function Page() {
           "@id": "https://www.adhunikpowertech.com/#organization"
         },
         "variesBy": [
-          "https://schema.org/model",
           "https://schema.org/size"
         ],
         "aggregateRating": {
@@ -147,6 +146,8 @@ export default function Page() {
           {
             "@type": "Product",
             "sku": "AP-OC-1.5TR",
+            "model": "AP-OC-1.5TR",
+            "size": "1.5 TR (550 × 550 × 1000 mm)",
             "name": "Adhunik 1.5 TR Oil Chiller Unit",
             "image": "https://www.adhunikpowertech.com/oilchiller.webp",
             "description": "1.5 TR reciprocating compressor oil chiller (R-407C) with 550 × 550 × 1000 mm footprint, 1 HP TEFC IE-2 motor, and 28–36 LPM hydraulic gear pump.",
@@ -179,6 +180,8 @@ export default function Page() {
           {
             "@type": "Product",
             "sku": "AP-OC-3TR",
+            "model": "AP-OC-3TR",
+            "size": "3 TR (750 × 750 × 1200 mm)",
             "name": "Adhunik 3 TR Oil Chiller Unit",
             "image": "https://www.adhunikpowertech.com/oilchiller.webp",
             "description": "3 TR Copeland Scroll oil chiller (R-410A) with 750 × 750 × 1200 mm footprint, 1 HP TEFC IE-2 motor, and 28–36 LPM hydraulic gear pump.",
@@ -187,6 +190,7 @@ export default function Page() {
               "@type": "Offer",
               "url": "https://www.adhunikpowertech.com/industrial-oil-chiller-manufacturer-in-india#catalog",
               "priceCurrency": "INR",
+              "price": "240000", // replace with your actual 3 TR price
               "availability": "https://schema.org/InStock",
               "itemCondition": "https://schema.org/NewCondition",
               "areaServed": { "@type": "Country", "name": "India" },
@@ -210,6 +214,8 @@ export default function Page() {
           {
             "@type": "Product",
             "sku": "AP-OC-5TR",
+            "model": "AP-OC-5TR",
+            "size": "5 TR (950 × 950 × 1270 mm)",
             "name": "Adhunik 5 TR Oil Chiller Unit",
             "image": "https://www.adhunikpowertech.com/oilchiller.webp",
             "description": "5 TR Copeland Scroll oil chiller (R-410A) with 950 × 950 × 1270 mm footprint, 1 HP TEFC IE-2 motor, and 40–60 LPM hydraulic gear pump.",
@@ -218,6 +224,7 @@ export default function Page() {
               "@type": "Offer",
               "url": "https://www.adhunikpowertech.com/industrial-oil-chiller-manufacturer-in-india#catalog",
               "priceCurrency": "INR",
+              "price": "340000", // replace with your actual 5 TR price
               "availability": "https://schema.org/InStock",
               "itemCondition": "https://schema.org/NewCondition",
               "areaServed": { "@type": "Country", "name": "India" },
@@ -241,6 +248,8 @@ export default function Page() {
           {
             "@type": "Product",
             "sku": "AP-OC-8TR",
+            "model": "AP-OC-8TR",
+            "size": "8 TR (1050 × 1050 × 1460 mm)",
             "name": "Adhunik 8 TR Oil Chiller Unit",
             "image": "https://www.adhunikpowertech.com/oilchiller.webp",
             "description": "8 TR Copeland Scroll oil chiller (R-410A) with 1050 × 1050 × 1460 mm footprint, 3 HP TEFC IE-2 motor, and 90–110 LPM hydraulic gear pump.",
@@ -249,6 +258,7 @@ export default function Page() {
               "@type": "Offer",
               "url": "https://www.adhunikpowertech.com/industrial-oil-chiller-manufacturer-in-india#catalog",
               "priceCurrency": "INR",
+              "price": "450000", // replace with your actual 8 TR price
               "availability": "https://schema.org/InStock",
               "itemCondition": "https://schema.org/NewCondition",
               "areaServed": { "@type": "Country", "name": "India" },
