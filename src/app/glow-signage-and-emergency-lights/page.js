@@ -65,7 +65,7 @@ export const metadata = {
     title: "Glow Signage, Emergency Lights Contractor & Supplier in Delhi NCR, Gurugram | Adhunik FireXpert",
     description:
       "Adhunik FireXpert: Top Glow Signage & Emergency Lights contractor, supplier & dealer in Delhi NCR, Gurugram, Noida & Jaipur. Get ISI/NFPA-compliant installation & maintenance for safe evacuation. Contact us!",
-    url: "https://www.adhunikpowertech.com/glow-signage-&-emergency-lights",
+    url: "https://www.adhunikpowertech.com/glow-signage-and-emergency-lights",
     type: "website",
     images: [
       {
@@ -77,7 +77,7 @@ export const metadata = {
     ],
   },
   alternates: {
-    canonical: "https://www.adhunikpowertech.com/glow-signage-&-emergency-lights", 
+    canonical: "https://www.adhunikpowertech.com/glow-signage-and-emergency-lights", 
   },
   twitter: {
     card: "summary_large_image",

@@ -18,7 +18,7 @@ export const metadata = {
     "product development in HVAC",
   ],
     alternates: {
-    canonical: "https://www.adhunikpowertech.com/manufacturing-and-r-&-d",  
+    canonical: "https://www.adhunikpowertech.com/manufacturing-and-rd",  
   },
 };
 
