@@ -113,6 +113,7 @@ const STATIC_PAGES = [
   'top-panel-ac-manufacturer-in-manesar',
   'top-panel-ac-manufacturer-in-hyderabad',
   'government-psu-panel-air-conditioners',
+  'industrial-oil-chiller-manufacturer-in-india',
   'support-form',
   'sitemap',
 ];

@@ -609,6 +609,13 @@ export default function Blog() {
       link: "/government-psu-panel-air-conditioners",
       img:"/Government & PSU Industrial PAC.webp",
     },
+    {id:70,
+      title: "Industrial Oil Chiller Manufacturer in India | CNC & Hydraulic Oil Chillers",
+      date: "Dec 2026",
+      image: "",
+      link: "/industrial-oil-chiller-manufacturer-in-india",
+      img:"/industrial oil chiller manufacturer in india.webp",
+    },
     ];
   
 
