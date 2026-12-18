@@ -20,7 +20,7 @@ export default function OilChillerIndia() {
   const [calcSafetyMargin, setCalcSafetyMargin] = useState(20);
 
   // Keep aligned with the actual file in your /public/ folder
-  const REAL_PRODUCT_IMAGE = "/Industrial Oil Chiller.webp";
+  const REAL_PRODUCT_IMAGE = "/industrial oil chiller manufacturer.webp";
 
   const MAIN_PRODUCT_URL = "https://www.adhunikpowertech.com/chiller-oil-water-coolant";
   const SUPPORT_URL = "/support-form";
