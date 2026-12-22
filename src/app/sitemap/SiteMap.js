@@ -123,6 +123,7 @@ export default function SiteMap() {
     {href: '/top-panel-ac-manufacturer-in-hyderabad', text: 'Panel AC Manufacturer in Hyderabad', title: 'Top & Best Panel AC Manufacturer in Hyderabad'},
     {href: '/government-psu-panel-air-conditioners', text: 'Government & PSU Panel Air Conditioners', title: 'Government & PSU Panel Air Conditioners: Overview, Applications, and Benefits' },
     {href: '/industrial-oil-chiller-manufacturer-in-india', text: 'Industrial Oil Chiller Manufacturer in India', title: 'Industrial Oil Chiller Manufacturer in India | CNC & Hydraulic Oil Chillers' },
+    {href: '/top-industrial-oil-chiller-manufacturer-in-india', text: 'Top Industrial Oil Chiller Manufacturer in India', title: 'Top Industrial Oil Chiller Manufacturer in India | CNC & Hydraulic Oil Chillers' },
 ];
 
   return (

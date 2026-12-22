@@ -616,6 +616,13 @@ export default function Blog() {
       link: "/industrial-oil-chiller-manufacturer-in-india",
       img:"/industrial oil chiller manufacturer in india.webp",
     },
+    {id:71,
+      title: "Top Industrial Oil Chiller Manufacturer in India",
+      date: "Dec 2026",
+      image: "",
+      link: "/top-industrial-oil-chiller-manufacturer-in-india",
+      img:"/Top Industrial Oil Chiller Manufacturer in India.webp",
+    },
     ];
   
 
